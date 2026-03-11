@@ -1,0 +1,5 @@
+{
+  "name": "Interval Workout Timer",
+  "description": "A simple and effective interval timer for workouts with customizable workout and rest periods and audio cues.",
+  "requestFramePermissions": []
+}
